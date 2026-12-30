@@ -1,0 +1,6 @@
+{
+  "name": "Sunstone Run",
+  "description": "A fast-paced 3D temple endless runner built for mobile touch and desktop play. Swipe to switch lanes, tap to jump, and collect gold coins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
